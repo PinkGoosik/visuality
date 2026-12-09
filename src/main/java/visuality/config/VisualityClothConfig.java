@@ -31,11 +31,11 @@ public class VisualityClothConfig extends VisualityConfig implements ConfigData 
 
 	private static void setupEntries(ConfigCategory category, ConfigEntryBuilder entryBuilder) {
 		var config = VisualityMod.config;
-//		category.addEntry(entryBuilder.startBooleanToggle(text("option.slime"), config.slimeEnabled)
-//				.setDefaultValue(true)
-//				.setSaveConsumer(newValue -> config.slimeEnabled = newValue)
-//				.build());
-//
+		category.addEntry(entryBuilder.startBooleanToggle(text("option.slime"), config.slimeEnabled)
+				.setDefaultValue(true)
+				.setSaveConsumer(newValue -> config.slimeEnabled = newValue)
+				.build());
+
 //		category.addEntry(entryBuilder.startColorField(text("option.slime.color"), config.slimeColor)
 //			.setDefaultValue(TextColor.fromRgb(8978297))
 //			.setSaveConsumer(newValue -> config.slimeColor = TextColor.fromRgb(newValue))

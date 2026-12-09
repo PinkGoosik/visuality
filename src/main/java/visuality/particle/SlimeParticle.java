@@ -11,7 +11,7 @@ public class SlimeParticle extends SingleQuadParticle {
 
 	private SlimeParticle(ClientLevel world, double x, double y, double z, double color, double size, TextureAtlasSprite sprite) {
 		super(world, x, y, z, 0, 0, 0, sprite);
-		this.setColor((int) color);
+//		this.setColor((int) color);
 		this.setAlpha(0.8F);
 		this.xd *= 0.1D;
 		this.yd *= 0.1D;
