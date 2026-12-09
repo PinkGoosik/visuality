@@ -3,7 +3,6 @@
   "package": "visuality.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": [
-    "AmethystClusterMixin",
     "CreeperEntityMixin",
     "LivingEntityMixin",
     "SlimeEntityMixin",

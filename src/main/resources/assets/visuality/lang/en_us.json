@@ -4,17 +4,19 @@
   "config.visuality.general": "General",
   "config.visuality.option.slime": "Slime Blobs Enabled",
   "config.visuality.option.slime.color": "Slime Blobs Color",
-  "config.visuality.option.charge": "Charge Particle Enabled",
+  "config.visuality.option.charge": "Charged Creeper Particle Enabled",
   "config.visuality.option.sparkle": "Sparkle Particle Enabled",
-  "config.visuality.option.soul": "Soul Particle Enabled",
+  "config.visuality.option.soul": "Soul Sand Soul Particle Enabled",
   "config.visuality.option.waterCircle": "Water Circles Enabled",
   "config.visuality.option.waterCircle.colored": "Water Circles Colored",
   "config.visuality.option.waterCircle.density": "Water Circles Density",
   "config.visuality.option.waterCircle.radius": "Water Circles Radius",
-  "config.visuality.option.hitParticles": "Hit Particles Enabled",
-  "config.visuality.option.hitParticles.entries": "Hit Particles Entries",
-  "config.visuality.option.shinyArmor": "Shiny Armor Enabled",
-  "config.visuality.option.shinyArmor.entries": "Shiny Armor Entries",
-  "config.visuality.option.shinyBlocks": "Shiny Blocks Enabled",
-  "config.visuality.option.shinyBlocks.entries": "Shiny Blocks Entries"
+
+  "config.visuality.option.hitParticles": "Entity Hit Particles Enabled",
+  "config.visuality.option.hitParticles.entries": "Entities with Hit Particles",
+
+  "config.visuality.option.shinyArmor": "Sparkling Armor Enabled",
+  "config.visuality.option.shinyArmor.entries": "Sparkling Armor Items",
+  "config.visuality.option.shinyBlocks": "Sparkling Blocks Enabled",
+  "config.visuality.option.shinyBlocks.entries": "Sparkling Blocks"
 }

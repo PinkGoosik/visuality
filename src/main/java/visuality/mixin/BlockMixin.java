@@ -6,6 +6,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.AmethystClusterBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -25,6 +26,7 @@ public abstract class BlockMixin extends BlockBehaviour implements ItemLike {
 		super(settings);
 	}
 
+
 	@Inject(method = "animateTick", at = @At("TAIL"))
 	void randomDisplayTick(BlockState state, Level world, BlockPos pos, RandomSource random, CallbackInfo ci) {
 		if(VisualityMod.config.soulEnabled && state.is(BlockTags.WITHER_SUMMON_BASE_BLOCKS)) {
@@ -37,6 +39,15 @@ public abstract class BlockMixin extends BlockBehaviour implements ItemLike {
 				}
 			}
 		}
+//		if(VisualityMod.config.shinyBlocksEnabled) {
+//			if(state.getBlock() instanceof AmethystClusterBlock && visuality$height > 5 && random.nextFloat() > 0.5) {
+//				double x = pos.getX() + random.nextDouble();
+//				double y = pos.getY() + random.nextDouble();
+//				double z = pos.getZ() + random.nextDouble();
+//				ParticleUtils.add(world, VisualityParticles.SPARKLE, x, y, z);
+//			}
+//
+//		}
 		if(VisualityMod.config.shinyBlocksEnabled && ShinyBlockRegistry.isShiny(state)) {
 			for(Direction direction : Direction.values()) {
 				BlockPos offset = pos.relative(direction);

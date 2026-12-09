@@ -8,7 +8,8 @@ public class VisualityConfig {
 	public static final ArrayList<String> DEFAULT_HIT_PARTICLES = new ArrayList<>(List.of(
 			"minecraft:skeleton/visuality:bone", "minecraft:skeleton_horse/visuality:bone",
 			"minecraft:stray/visuality:bone", "minecraft:wither_skeleton/visuality:wither_bone",
-			"minecraft:chicken/visuality:feather", "minecraft:villager/visuality:emerald"));
+			"minecraft:chicken/visuality:feather", "minecraft:villager/visuality:emerald",
+			"minecraft:zombie_villager/visuality:emerald"));
 
 	public static final ArrayList<String> DEFAULT_SHINY_ARMOR = new ArrayList<>(List.of(
 			"minecraft:golden_helmet", "minecraft:golden_chestplate",
@@ -17,7 +18,7 @@ public class VisualityConfig {
 			"minecraft:diamond_leggings", "minecraft:diamond_boots"));
 
 	public static final ArrayList<String> DEFAULT_SHINY_BLOCKS = new ArrayList<>(List.of(
-			"#minecraft:gold_ores", "#minecraft:diamond_ores", "#minecraft:emerald_ores"));
+			"#minecraft:gold_ores", "#minecraft:diamond_ores", "#minecraft:emerald_ores", "minecraft:amethyst_cluster"));
 
 	public boolean slimeEnabled = true;
 	public TextColor slimeColor = TextColor.fromRgb(8978297);
