@@ -32,7 +32,7 @@ jobs:
           all: true
 
       - name: Publish
-        uses: Kir-Antipov/mc-publish@v3.3.0
+        uses: Kira-NT/mc-publish@v3
         with:
           modrinth-id: ${{ steps.props.outputs.modrinth_id }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
@@ -46,8 +46,8 @@ jobs:
           version: ${{ github.event.release.tag_name }}
 
           version-type: beta
-          loaders: |
-            fabric
+          loaders: fabric
+          environment: client
 
           game-versions: ${{ steps.props.outputs.minecraft_version_range }}
           game-version-filter: releases
@@ -56,8 +56,7 @@ jobs:
             fabric-api
             cloth-config
 
-          java: |
-            25
+          java: 25
 
           retry-attempts: 0
           fail-mode: skip
@@ -67,10 +66,3 @@ jobs:
         with:
           files: "build/libs/*"
           repo-token: ${{ secrets.GH_TOKEN }}
-
-      - name: Hit mod update webhook
-        uses: fjogeleit/http-request-action@v1
-        with:
-          url: ${{ secrets.MOD_UPDATE_WEBHOOK }}
-          method: 'GET'
-          preventFailureOnNoResponse: 'true'
