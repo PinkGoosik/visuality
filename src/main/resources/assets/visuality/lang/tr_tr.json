@@ -1,0 +1,20 @@
+{
+  "modmenu.descriptionTranslation.visuality": "Yeni parçacıklarla oyunun görünümünü zenginleştirir.",
+  "config.visuality.title": "Visuality Ayarları",
+  "config.visuality.general": "Genel",
+  "config.visuality.option.slime": "Balçık damlalarını göster",
+  "config.visuality.option.slime.color": "Balçık damlalarının rengi",
+  "config.visuality.option.charge": "Yüklü Creeper parçacıklarını göster",
+  "config.visuality.option.sparkle": "Işıltı parçacıklarını göster",
+  "config.visuality.option.soul": "Ruh kumundan yükselen ruhları göster",
+  "config.visuality.option.waterCircle": "Sudaki halkaları göster",
+  "config.visuality.option.waterCircle.colored": "Sudaki halkaları renklendir",
+  "config.visuality.option.waterCircle.density": "Sudaki halkaların yoğunluğu",
+  "config.visuality.option.waterCircle.radius": "Sudaki halkaların yarıçapı",
+  "config.visuality.option.hitParticles": "Darbe parçacıklarını göster",
+  "config.visuality.option.hitParticles.entries": "Vurulduğunda parçacık çıkan varlıklar",
+  "config.visuality.option.shinyArmor": "Zırhlarda ışıltı göster",
+  "config.visuality.option.shinyArmor.entries": "Işıltılı zırh parçaları",
+  "config.visuality.option.shinyBlocks": "Bloklarda ışıltı göster",
+  "config.visuality.option.shinyBlocks.entries": "Işıltılı bloklar"
+}
